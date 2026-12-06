@@ -15,7 +15,7 @@
 ###
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NAME-studio&show_icons=true&hide_border=true&theme=dark&title_color=e05252&icon_color=e05252&bg_color=0d1117" alt="статистика" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NAME-studio&theme=github_dark" alt="статистика" />
 </p>
 
 ###
