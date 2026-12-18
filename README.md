@@ -1,16 +1,19 @@
 <h1 align="center">NAME studio</h1>
 
-<p align="center">сайты · приложения · Minecraft</p>
+<p align="center">
+  <code>// SYSTEM: WEB-INTERFACE · 07-UNIT</code><br>
+  <code>// SECTOR: SITES · APPS · MINECRAFT</code>
+</p>
 
 ###
 
-<div align="center">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=js,nodejs,electron,html,css" height="40" alt="js, node, electron, html, css" />
-</div>
+</p>
 
-<div align="center">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=java,git,githubactions,vscode" height="40" alt="java, git, actions, vscode" />
-</div>
+</p>
 
 ###
 
@@ -28,12 +31,15 @@
   </picture>
 </p>
 
-### 
+###
 
 <p align="center">
-  <a href="https://github.com/NAME-studio/aniverse">⭐ Aniverse — мой основной проект</a> ·
+  <code>// CHANNELS</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/NAME-studio/aniverse">Aniverse</a> ·
   <a href="https://name-studio.github.io/Portfolio/">портфолио</a> ·
   <a href="https://github.com/NAME-studio/kubik-launcher/releases/latest">лаунчер</a> ·
   <a href="https://discord.gg/VCemrH6M44">discord</a>
 </p>
-
