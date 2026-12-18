@@ -1,8 +1,7 @@
 <h1 align="center">NAME studio</h1>
 
 <p align="center">
-  <code>// SYSTEM: WEB-INTERFACE · 07-UNIT</code><br>
-  <code>// SECTOR: SITES · APPS · MINECRAFT</code>
+  <img src="https://img.shields.io/static/v1?label=SECTOR&message=SITES%20%C2%B7%20APPS%20%C2%B7%20MINECRAFT&color=1a2d4a&style=flat" alt="sector" />
 </p>
 
 ###
