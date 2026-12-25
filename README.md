@@ -35,6 +35,5 @@
 <p align="center">
   <a href="https://github.com/NAME-studio/aniverse">Aniverse</a> ·
   <a href="https://name-studio.github.io/Portfolio/">портфолио</a> ·
-  <a href="https://github.com/NAME-studio/kubik-launcher/releases/latest">лаунчер</a> ·
-  <a href="https://discord.gg/VCemrH6M44">discord</a>
+  <a href="https://github.com/NAME-studio/kubik-launcher/releases/latest">лаунчер</a>
 </p>
